@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://adabbu466-commits.github.io/codecraft-APK/sitemap.xml
